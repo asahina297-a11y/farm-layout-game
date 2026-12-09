@@ -1,0 +1,9 @@
+{
+  "name": "farm-layout-game",
+  "private": true,
+  "type": "module",
+  "description": "ビルド不要の静的サイト。package.json はテスト（node --test）のためだけにある",
+  "scripts": {
+    "test": "node --test"
+  }
+}
