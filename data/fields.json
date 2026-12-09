@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "fitMultiplier": { "good": 1.3, "normal": 1.0, "bad": 0.6 },
+  "wetDarken": 0.62,
+  "fields": [
+    { "id": "standard", "name": "標準の畑", "soil": "褐色森林土", "unlock": "start",
+      "colors": { "top": "#7F6143", "side": "#5C4630", "mound": "#876848", "speck": "#6C5238" } },
+    { "id": "kanto_kuroboku", "name": "関東の台地", "soil": "黒ボク土", "unlock": "start",
+      "colors": { "top": "#3A302A", "side": "#29211C", "mound": "#463A31", "speck": "#5A4B40" } },
+    { "id": "kagoshima_shirasu", "name": "鹿児島のシラス台地", "soil": "シラス", "unlock": "mid",
+      "colors": { "top": "#CDC4B1", "side": "#A39A87", "mound": "#C2B8A3", "speck": "#EFEBE1" } },
+    { "id": "okinawa_red", "name": "沖縄の赤土", "soil": "国頭マージ", "unlock": "mid",
+      "colors": { "top": "#B0623A", "side": "#86472A", "mound": "#A95D37", "speck": "#C98A48" } },
+    { "id": "niigata_lowland", "name": "新潟の低地", "soil": "灰色低地土", "unlock": "late",
+      "colors": { "top": "#7C7A70", "side": "#5E5C54", "mound": "#757369", "speck": "#66767C" } }
+  ]
+}
